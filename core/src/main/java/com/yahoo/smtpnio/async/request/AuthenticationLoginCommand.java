@@ -74,7 +74,7 @@ public class AuthenticationLoginCommand extends AbstractAuthenticationCommand {
 
     @Override
     public ByteBuf getNextCommandLineAfterContinuation(@Nonnull final SmtpResponse serverResponse) throws SmtpAsyncClientException {
-        // check if server replies and error.
+        // check if server replies an error.
         if (serverResponse.getReplyType() == SmtpResponse.ReplyType.NEGATIVE_TRANSIENT
                 || serverResponse.getReplyType() == SmtpResponse.ReplyType.NEGATIVE_PERMANENT) {
             throw new SmtpAsyncClientException(

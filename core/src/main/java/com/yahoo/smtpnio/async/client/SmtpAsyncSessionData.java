@@ -142,7 +142,7 @@ public final class SmtpAsyncSessionData {
      *
      * @param host host name
      * @param port port number
-     * @param enableSsl whether if SSL is enabled
+     * @param enableSsl whether SSL is enabled
      * @return {@link DataBuilder} instance with the specified arguments
      * @throws SmtpAsyncClientException with {@link FailureType#INVALID_INPUT} when the host is null
      */
@@ -192,7 +192,7 @@ public final class SmtpAsyncSessionData {
     }
 
     /**
-     * @return whether if SSL is enabled
+     * @return whether SSL is enabled
      */
     public boolean isSslEnabled() {
         return enableSsl;

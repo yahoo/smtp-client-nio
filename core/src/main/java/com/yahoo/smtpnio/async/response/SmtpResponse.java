@@ -23,7 +23,7 @@ public class SmtpResponse {
     private static final char SPACE = ' ';
 
     /**
-     * This defines a collection of common reply codes according to the SMTP RFC standards. The general, the codes follow this format:
+     * This defines a collection of common reply codes according to the SMTP RFC standards. In general, the codes follow this format:
      *
      * 2yz Positive Completion reply
      *
@@ -176,7 +176,7 @@ public class SmtpResponse {
     }
 
     /**
-     * Indicates whether if the command requires additional input. The DATA command is an example that has this.
+     * Indicates whether the command requires additional input. The DATA command is an example that has this.
      *
      * @return true if and only if the command sent requires additional input to complete
      */
@@ -185,7 +185,7 @@ public class SmtpResponse {
     }
 
     /**
-     * Indicates whether if the response is the last line of a response. multiline responses are indicated by a hyphen
+     * Indicates whether the response is the last line of a response. multiline responses are indicated by a hyphen
      * immediately after the response code. See RFC 5321 section 4.2.1 for details.
      *
      * @return true if and only if the response is a terminating response (no more expected responses after)

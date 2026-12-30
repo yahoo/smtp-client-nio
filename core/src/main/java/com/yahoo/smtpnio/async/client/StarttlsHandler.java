@@ -40,7 +40,7 @@ import io.netty.util.concurrent.GenericFutureListener;
  *
  * <li>2. process EHLO response and send STARTTLS.</li>
  *
- * <li>3. process STARTLS response and upgrade plain connection to ssl connection.</li>
+ * <li>3. process STARTTLS response and upgrade plain connection to ssl connection.</li>
  *
  * <li>4. wait for ssl connection completed, finish the session future if ssl succeeds, otherwise fails.</li>
  * </ul>
@@ -293,7 +293,7 @@ public class StarttlsHandler extends MessageToMessageDecoder<SmtpResponse> {
     }
 
     /**
-     * Closes the connection and clean up class members to avoids loitering.
+     * Closes the connection and cleans up class members to avoid loitering.
      *
      * @param ctx the ChannelHandlerContext
      */

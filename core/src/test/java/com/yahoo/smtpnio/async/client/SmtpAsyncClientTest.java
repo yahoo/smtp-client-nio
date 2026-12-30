@@ -119,7 +119,7 @@ public class SmtpAsyncClientTest {
         Assert.assertEquals(handlerCaptor.getAllValues().get(1).getClass(), SmtpClientRespReader.class, "expected class mismatched.");
         Assert.assertEquals(handlerCaptor.getAllValues().get(2).getClass(), StringDecoder.class, "expected class mismatched.");
         Assert.assertEquals(handlerCaptor.getAllValues().get(3).getClass(), StringEncoder.class, "expected class mismatched.");
-        Assert.assertEquals(handlerCaptor.getAllValues().get(4).getClass(), ChunkedWriteHandler.class, "expected class missmatched.");
+        Assert.assertEquals(handlerCaptor.getAllValues().get(4).getClass(), ChunkedWriteHandler.class, "expected class mismatched.");
         Assert.assertEquals(handlerCaptor.getAllValues().get(5).getClass(), SmtpClientRespDecoder.class, "expected class mismatched.");
 
         // verify GenericFutureListener.operationComplete()
@@ -209,7 +209,7 @@ public class SmtpAsyncClientTest {
         Assert.assertEquals(handlerCaptor.getAllValues().get(1).getClass(), SmtpClientRespReader.class, "expected class mismatched.");
         Assert.assertEquals(handlerCaptor.getAllValues().get(2).getClass(), StringDecoder.class, "expected class mismatched.");
         Assert.assertEquals(handlerCaptor.getAllValues().get(3).getClass(), StringEncoder.class, "expected class mismatched.");
-        Assert.assertEquals(handlerCaptor.getAllValues().get(4).getClass(), ChunkedWriteHandler.class, "expected class missmatched.");
+        Assert.assertEquals(handlerCaptor.getAllValues().get(4).getClass(), ChunkedWriteHandler.class, "expected class mismatched.");
         Assert.assertEquals(handlerCaptor.getAllValues().get(5).getClass(), SmtpClientRespDecoder.class, "expected class mismatched.");
 
         // verify GenericFutureListener.operationComplete()
@@ -292,7 +292,7 @@ public class SmtpAsyncClientTest {
         Assert.assertEquals(handlerCaptor.getAllValues().get(1).getClass(), SmtpClientRespReader.class, "expected class mismatched.");
         Assert.assertEquals(handlerCaptor.getAllValues().get(2).getClass(), StringDecoder.class, "expected class mismatched.");
         Assert.assertEquals(handlerCaptor.getAllValues().get(3).getClass(), StringEncoder.class, "expected class mismatched.");
-        Assert.assertEquals(handlerCaptor.getAllValues().get(4).getClass(), ChunkedWriteHandler.class, "expected class missmatched.");
+        Assert.assertEquals(handlerCaptor.getAllValues().get(4).getClass(), ChunkedWriteHandler.class, "expected class mismatched.");
         Assert.assertEquals(handlerCaptor.getAllValues().get(5).getClass(), SmtpClientRespDecoder.class, "expected class mismatched.");
 
         // verify GenericFutureListener.operationComplete()
@@ -375,7 +375,7 @@ public class SmtpAsyncClientTest {
         Assert.assertEquals(handlerCaptor.getAllValues().get(1).getClass(), SmtpClientRespReader.class, "expected class mismatched.");
         Assert.assertEquals(handlerCaptor.getAllValues().get(2).getClass(), StringDecoder.class, "expected class mismatched.");
         Assert.assertEquals(handlerCaptor.getAllValues().get(3).getClass(), StringEncoder.class, "expected class mismatched.");
-        Assert.assertEquals(handlerCaptor.getAllValues().get(4).getClass(), ChunkedWriteHandler.class, "expected class missmatched.");
+        Assert.assertEquals(handlerCaptor.getAllValues().get(4).getClass(), ChunkedWriteHandler.class, "expected class mismatched.");
         Assert.assertEquals(handlerCaptor.getAllValues().get(5).getClass(), SmtpClientRespDecoder.class, "expected class mismatched.");
 
         // verify GenericFutureListener.operationComplete()
@@ -460,7 +460,7 @@ public class SmtpAsyncClientTest {
         Assert.assertEquals(handlerCaptor.getAllValues().get(1).getClass(), SmtpClientRespReader.class, "expected class mismatched.");
         Assert.assertEquals(handlerCaptor.getAllValues().get(2).getClass(), StringDecoder.class, "expected class mismatched.");
         Assert.assertEquals(handlerCaptor.getAllValues().get(3).getClass(), StringEncoder.class, "expected class mismatched.");
-        Assert.assertEquals(handlerCaptor.getAllValues().get(4).getClass(), ChunkedWriteHandler.class, "expected class missmatched.");
+        Assert.assertEquals(handlerCaptor.getAllValues().get(4).getClass(), ChunkedWriteHandler.class, "expected class mismatched.");
         Assert.assertEquals(handlerCaptor.getAllValues().get(5).getClass(), SmtpClientRespDecoder.class, "expected class mismatched.");
 
         // verify GenericFutureListener.operationComplete()
@@ -550,7 +550,7 @@ public class SmtpAsyncClientTest {
         Assert.assertEquals(handlerCaptor.getAllValues().get(1).getClass(), SmtpClientRespReader.class, "expected class mismatched.");
         Assert.assertEquals(handlerCaptor.getAllValues().get(2).getClass(), StringDecoder.class, "expected class mismatched.");
         Assert.assertEquals(handlerCaptor.getAllValues().get(3).getClass(), StringEncoder.class, "expected class mismatched.");
-        Assert.assertEquals(handlerCaptor.getAllValues().get(4).getClass(), ChunkedWriteHandler.class, "expected class missmatched.");
+        Assert.assertEquals(handlerCaptor.getAllValues().get(4).getClass(), ChunkedWriteHandler.class, "expected class mismatched.");
         Assert.assertEquals(handlerCaptor.getAllValues().get(5).getClass(), SmtpClientRespDecoder.class, "expected class mismatched.");
 
         // verify GenericFutureListener.operationComplete()
@@ -637,7 +637,7 @@ public class SmtpAsyncClientTest {
         Assert.assertEquals(handlerCaptor.getAllValues().get(1).getClass(), SmtpClientRespReader.class, "expected class mismatched.");
         Assert.assertEquals(handlerCaptor.getAllValues().get(2).getClass(), StringDecoder.class, "expected class mismatched.");
         Assert.assertEquals(handlerCaptor.getAllValues().get(3).getClass(), StringEncoder.class, "expected class mismatched.");
-        Assert.assertEquals(handlerCaptor.getAllValues().get(4).getClass(), ChunkedWriteHandler.class, "expected class missmatched.");
+        Assert.assertEquals(handlerCaptor.getAllValues().get(4).getClass(), ChunkedWriteHandler.class, "expected class mismatched.");
         Assert.assertEquals(handlerCaptor.getAllValues().get(5).getClass(), SmtpClientRespDecoder.class, "expected class mismatched.");
 
         // verify GenericFutureListener.operationComplete()
@@ -727,7 +727,7 @@ public class SmtpAsyncClientTest {
         Assert.assertEquals(handlerCaptor.getAllValues().get(1).getClass(), SmtpClientRespReader.class, "expected class mismatched.");
         Assert.assertEquals(handlerCaptor.getAllValues().get(2).getClass(), StringDecoder.class, "expected class mismatched.");
         Assert.assertEquals(handlerCaptor.getAllValues().get(3).getClass(), StringEncoder.class, "expected class mismatched.");
-        Assert.assertEquals(handlerCaptor.getAllValues().get(4).getClass(), ChunkedWriteHandler.class, "expected class missmatched.");
+        Assert.assertEquals(handlerCaptor.getAllValues().get(4).getClass(), ChunkedWriteHandler.class, "expected class mismatched.");
         Assert.assertEquals(handlerCaptor.getAllValues().get(5).getClass(), SmtpClientRespDecoder.class, "expected class mismatched.");
 
         // verify GenericFutureListener.operationComplete()
@@ -819,7 +819,7 @@ public class SmtpAsyncClientTest {
         Assert.assertEquals(handlerCaptor.getAllValues().get(1).getClass(), SmtpClientRespReader.class, "expected class mismatched.");
         Assert.assertEquals(handlerCaptor.getAllValues().get(2).getClass(), StringDecoder.class, "expected class mismatched.");
         Assert.assertEquals(handlerCaptor.getAllValues().get(3).getClass(), StringEncoder.class, "expected class mismatched.");
-        Assert.assertEquals(handlerCaptor.getAllValues().get(4).getClass(), ChunkedWriteHandler.class, "expected class missmatched.");
+        Assert.assertEquals(handlerCaptor.getAllValues().get(4).getClass(), ChunkedWriteHandler.class, "expected class mismatched.");
         Assert.assertEquals(handlerCaptor.getAllValues().get(5).getClass(), SmtpClientRespDecoder.class, "expected class mismatched.");
 
         // verify GenericFutureListener.operationComplete()
@@ -911,7 +911,7 @@ public class SmtpAsyncClientTest {
         Assert.assertEquals(handlerCaptor.getAllValues().get(1).getClass(), SmtpClientRespReader.class, "expected class mismatched.");
         Assert.assertEquals(handlerCaptor.getAllValues().get(2).getClass(), StringDecoder.class, "expected class mismatched.");
         Assert.assertEquals(handlerCaptor.getAllValues().get(3).getClass(), StringEncoder.class, "expected class mismatched.");
-        Assert.assertEquals(handlerCaptor.getAllValues().get(4).getClass(), ChunkedWriteHandler.class, "expected class missmatched.");
+        Assert.assertEquals(handlerCaptor.getAllValues().get(4).getClass(), ChunkedWriteHandler.class, "expected class mismatched.");
         Assert.assertEquals(handlerCaptor.getAllValues().get(5).getClass(), SmtpClientRespDecoder.class, "expected class mismatched.");
 
         // verify GenericFutureListener.operationComplete()
@@ -1012,7 +1012,7 @@ public class SmtpAsyncClientTest {
         Assert.assertEquals(handlerCaptor.getAllValues().get(1).getClass(), SmtpClientRespReader.class, "expected class mismatched.");
         Assert.assertEquals(handlerCaptor.getAllValues().get(2).getClass(), StringDecoder.class, "expected class mismatched.");
         Assert.assertEquals(handlerCaptor.getAllValues().get(3).getClass(), StringEncoder.class, "expected class mismatched.");
-        Assert.assertEquals(handlerCaptor.getAllValues().get(4).getClass(), ChunkedWriteHandler.class, "expected class missmatched.");
+        Assert.assertEquals(handlerCaptor.getAllValues().get(4).getClass(), ChunkedWriteHandler.class, "expected class mismatched.");
         Assert.assertEquals(handlerCaptor.getAllValues().get(5).getClass(), SmtpClientRespDecoder.class, "expected class mismatched.");
 
         // verify GenericFutureListener.operationComplete()
@@ -1209,7 +1209,7 @@ public class SmtpAsyncClientTest {
         Assert.assertEquals(handlerCaptor.getAllValues().get(1).getClass(), SmtpClientRespReader.class, "expected class mismatched.");
         Assert.assertEquals(handlerCaptor.getAllValues().get(2).getClass(), StringDecoder.class, "expected class mismatched.");
         Assert.assertEquals(handlerCaptor.getAllValues().get(3).getClass(), StringEncoder.class, "expected class mismatched.");
-        Assert.assertEquals(handlerCaptor.getAllValues().get(4).getClass(), ChunkedWriteHandler.class, "expected class missmatched.");
+        Assert.assertEquals(handlerCaptor.getAllValues().get(4).getClass(), ChunkedWriteHandler.class, "expected class mismatched.");
         Assert.assertEquals(handlerCaptor.getAllValues().get(5).getClass(), SmtpClientRespDecoder.class, "expected class mismatched.");
 
         // verify GenericFutureListener.operationComplete()

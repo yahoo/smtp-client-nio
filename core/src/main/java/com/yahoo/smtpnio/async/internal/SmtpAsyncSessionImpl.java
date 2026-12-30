@@ -35,7 +35,7 @@ import io.netty.channel.ChannelPromise;
 import io.netty.handler.timeout.IdleStateEvent;
 
 /**
- * This class defines the implementation that establishes a session with a SMTP server, as well handling commands and events.
+ * This class defines the implementation that establishes a session with a SMTP server, as well as handling commands and events.
  */
 @NotThreadSafe
 public class SmtpAsyncSessionImpl implements SmtpAsyncSession, SmtpCommandChannelEventProcessor, ChannelFutureListener {
@@ -264,7 +264,7 @@ public class SmtpAsyncSessionImpl implements SmtpAsyncSession, SmtpCommandChanne
      */
     private void sendRequest(@Nonnull final ByteBuf request, @Nonnull final SmtpRequest command) throws SmtpAsyncClientException {
         if (isDebugEnabled()) {
-            // log given request if it not sensitive, otherwise log the debug data decided by command
+            // log given request if it is not sensitive, otherwise log the debug data decided by command
             logger.debug(CLIENT_LOG_REC, sessionId, getUserInfo(),
                     (!command.isCommandLineDataSensitive()) ? request.toString(StandardCharsets.UTF_8) : command.getDebugData());
         }
@@ -285,7 +285,7 @@ public class SmtpAsyncSessionImpl implements SmtpAsyncSession, SmtpCommandChanne
      */
     private void sendContinuation(@Nonnull final SmtpRequest command, final SmtpResponse serverResponse) throws SmtpAsyncClientException {
         if (isDebugEnabled()) {
-            // log given request if it not sensitive, otherwise log the debug data decided by command
+            // log given request if it is not sensitive, otherwise log the debug data decided by command
             logger.debug(CLIENT_LOG_REC, sessionId, getUserInfo(),
                 (!command.isCommandLineDataSensitive())
                     ? command.getNextCommandLineAfterContinuation(serverResponse).toString(StandardCharsets.UTF_8)
@@ -305,7 +305,7 @@ public class SmtpAsyncSessionImpl implements SmtpAsyncSession, SmtpCommandChanne
      * Allows creating a channel promise provider, to be used upon writes.
      *
      * @param channel A channel.
-     * @return a way to obtain channel proses calling back this session, for the supplied channel.
+     * @return a way to obtain channel promises calling back this session, for the supplied channel.
      */
     private Supplier<ChannelPromise> writeFuture(final Channel channel) {
         SmtpAsyncSessionImpl session = this;
