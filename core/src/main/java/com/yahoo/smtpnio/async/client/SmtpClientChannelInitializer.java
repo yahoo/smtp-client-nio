@@ -25,7 +25,7 @@ final class SmtpClientChannelInitializer extends ChannelInitializer<SocketChanne
     /** Handler name for chunked write handler. */
     private static final String CHUNKED_WRITER = "chunked-writer";
 
-    /** Handler name for idle sate handler. */
+    /** Handler name for idle state handler. */
     private static final String IDLE_STATE_HANDLER_NAME = "idleStateHandler";
 
     /** Handler name for response reader. */

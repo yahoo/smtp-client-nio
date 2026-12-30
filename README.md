@@ -79,7 +79,7 @@ final boolean enableSsl = true;
 final SmtpAsyncSessionData sessionData = SmtpAsyncSessionData.newBuilder("smtp.example.com", 465, enableSsl)
         .setSessionContext("client007") // optional parameter used as an ID for debugging purposes
         .setSniNames(null) // optional list of SNI names
-        .setLocalAddress(null); // optional local address if present
+        .setLocalAddress(null) // optional local address if present
         .build();
 
 // Session configurations such as timeouts
@@ -109,7 +109,7 @@ final SmtpAsyncSession session = sessionResponse.getSession();
 ```
 
 ### Execute the SMTP command
-The follow code snippet demonstrates how to execute an **EHLO** command.
+The following code snippet demonstrates how to execute an **EHLO** command.
 
 ```java
 // Issue an "EHLO" command asynchronously

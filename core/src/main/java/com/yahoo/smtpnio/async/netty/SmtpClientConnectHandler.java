@@ -55,7 +55,7 @@ public class SmtpClientConnectHandler extends MessageToMessageDecoder<SmtpRespon
      * @param sessionFuture SMTP session future, should be set to done once ok is received
      * @param logOpt logging option for the session to be created
      * @param sessionId the session id
-     * @param sessionCtx context for the session information; it is used used for logging
+     * @param sessionCtx context for the session information; it is used for logging
      */
     public SmtpClientConnectHandler(@Nonnull final SmtpFuture<SmtpAsyncCreateSessionResponse> sessionFuture, @Nonnull final DebugMode logOpt,
             final long sessionId, @Nullable final Object sessionCtx) {
@@ -69,7 +69,7 @@ public class SmtpClientConnectHandler extends MessageToMessageDecoder<SmtpRespon
      * @param logger the {@link Logger} instance for {@link SmtpClientConnectHandler}
      * @param logOpt logging option for the session to be created
      * @param sessionId the session id
-     * @param sessionCtx context for the session information; it is used used for logging
+     * @param sessionCtx context for the session information; it is used for logging
      */
     SmtpClientConnectHandler(@Nonnull final SmtpFuture<SmtpAsyncCreateSessionResponse> sessionFuture,
             @Nonnull final Logger logger,

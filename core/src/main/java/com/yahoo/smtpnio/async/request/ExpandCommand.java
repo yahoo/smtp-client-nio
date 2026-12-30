@@ -13,7 +13,7 @@ public class ExpandCommand extends AbstractSmtpCommand {
     private static final String EXPN = "EXPN";
 
     /**
-     * Initializes a EXPN command object used to log out of the server. Note that not all SMTP servers have support for this command.
+     * Initializes an EXPN command object used to expand a mailing list. Note that not all SMTP servers have support for this command.
      */
     public ExpandCommand() {
         super(EXPN);

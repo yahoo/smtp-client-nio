@@ -96,7 +96,7 @@ public class MailCommand extends AbstractSmtpCommand {
 
 
     /**
-     * Initializes a MAIL command with a specified sender and a collection additional mail parameters.
+     * Initializes a MAIL command with a specified sender and a collection of additional mail parameters.
      *
      * @param sender the sender
      * @param mailParameters collection of mail parameters to be sent

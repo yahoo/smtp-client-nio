@@ -86,28 +86,28 @@ public class AuthenticationLoginCommandTest {
         final String password = cmd.getNextCommandLineAfterContinuation(new SmtpResponse("334 Enter password:")).toString(StandardCharsets.US_ASCII);
         Assert.assertEquals(password, "pass\r\n", "Password is incorrect");
 
-        // Exception should be catched if server asks for more input
+        // Exception should be caught if server asks for more input
         try {
             cmd.getNextCommandLineAfterContinuation(new SmtpResponse("334 Extra stuff"));
-            Assert.fail("Exception not catched after server ask for more data");
+            Assert.fail("Exception not caught after server ask for more data");
         } catch (SmtpAsyncClientException e) {
             Assert.assertEquals(e.getFailureType(),
                     SmtpAsyncClientException.FailureType.MORE_INPUT_THAN_EXPECTED,
                     "Wrong SmtpAsyncClientException type");
         }
 
-        // Exception should be catched if server response is 5xx
+        // Exception should be caught if server response is 5xx
         try {
             cmd.getNextCommandLineAfterContinuation(new SmtpResponse("504 Unrecognized authentication type"));
-            Assert.fail("Exception not catched if server response is 5xx");
+            Assert.fail("Exception not caught if server response is 5xx");
         } catch (SmtpAsyncClientException e) {
             Assert.assertEquals(e.getFailureType(), SmtpAsyncClientException.FailureType.COMMAND_NOT_ALLOWED, "Wrong SmtpAsyncClientException type");
         }
 
-        // Exception should be catched if server response is 4xx
+        // Exception should be caught if server response is 4xx
         try {
             cmd.getNextCommandLineAfterContinuation(new SmtpResponse("455  Server unable to accommodate parameters\n"));
-            Assert.fail("Exception not catched if server response is 5xx");
+            Assert.fail("Exception not caught if server response is 5xx");
         } catch (SmtpAsyncClientException e) {
             Assert.assertEquals(e.getFailureType(),
                     SmtpAsyncClientException.FailureType.COMMAND_NOT_ALLOWED,
@@ -160,7 +160,7 @@ public class AuthenticationLoginCommandTest {
         // Extra prompts
         try {
             cmd.getNextCommandLineAfterContinuation(new SmtpResponse("334 Extra stuff"));
-            Assert.fail("Exception not catched after server ask for more data");
+            Assert.fail("Exception not caught after server ask for more data");
         } catch (SmtpAsyncClientException e) {
             Assert.assertEquals(e.getFailureType(), SmtpAsyncClientException.FailureType.MORE_INPUT_THAN_EXPECTED,
                     "Wrong SmtpAsyncClientException type");
